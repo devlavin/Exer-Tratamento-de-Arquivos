@@ -1,0 +1,11 @@
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Arquivos compilados
+bin/
+*.class
+
+# Maven
+target/
